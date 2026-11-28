@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lgnzzz/Artist-Reference-Studio-download/releases/latest/download/ArtistReferenceStudio-Portable-win-x64.zip"><b>⬇ Scarica per Windows</b></a>
+  <a href="https://github.com/Lgnzzz/Artist-Reference-Studio-download/releases/latest/download/ArtistReferenceStudio-Portable-win-x64_2.zip"><b>⬇ Scarica per Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Lgnzzz/Artist-Reference-Studio-download/releases/latest/download/com.artistrefstudio.photoshop.sync_PS.ccx">Plugin per Photoshop</a>
   &nbsp;·&nbsp;

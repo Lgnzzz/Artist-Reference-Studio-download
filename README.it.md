@@ -19,6 +19,8 @@
   <a href="README.md">🇬🇧 English</a>
 </p>
 
+<p align="center"><img src="screenshot.png" width="900" alt="Artist Reference Studio"></p>
+
 ---
 
 ## Perché Artist Reference Studio

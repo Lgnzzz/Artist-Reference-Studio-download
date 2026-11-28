@@ -46,7 +46,7 @@ Requires Photoshop 25.10 or later.
 
 1. Download `com.artistrefstudio.photoshop.sync_PS.ccx` and double-click it: Creative Cloud installs the panel. Restart Photoshop.
 2. In the app open **Photoshop Sync**, turn on **Enable local communication** and copy the code.
-3. In Photoshop open **Plugins → Artist Reference Studio**, paste the code and press **Collega con codice**.
+3. In Photoshop open **Plugins → Artist Reference Studio**, paste the code and press **Connect with Code**.
 4. Press **Send Test Color** in the app: the panel shows `#DF1F96`. From now on, tap `Alt` over a reference to send its color.
 
 The link is saved on both sides, so you only do this once. If the code link doesn't work on your computer, the panel can also link through a local file: see **Photoshop Sync** in the app.

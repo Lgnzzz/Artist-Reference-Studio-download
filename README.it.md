@@ -65,4 +65,6 @@ Windows 11 a 64 bit. Nient'altro da installare.
 ## Privacy
 
 Artist Reference Studio lavora solo sul tuo computer e non raccoglie dati. Il collegamento con Photoshop resta sulla tua macchina (`localhost` o un file locale).
-Le impostazioni sono nella cartella `Data` accanto all'exe.
+Impostazioni, board e il file di collegamento con Photoshop sono salvati solo nella cartella `Data` accanto all'exe: niente viene scritto altrove sul PC. Il collegamento locale accetta solo richieste da questo computer con il tuo codice di abbinamento e rifiuta le pagine web.
+
+Il [codice sorgente](https://github.com/Lgnzzz/Artist-Reference-Studio) è pubblico per chi vuole verificarlo.

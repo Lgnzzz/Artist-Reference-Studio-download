@@ -58,7 +58,7 @@ Windows 11, 64-bit. Nothing else to install.
 > **On first launch** Windows may show *"Windows protected your PC"*, because the app isn't digitally signed.
 > Click **More info → Run anyway**.
 >
-> [VirusTotal scan](https://www.virustotal.com/gui/file/d929ae99be929075c197c5f74b789f39cd5153ba5f15ea60eade349befbdebf3/detection) of `ArtistReferenceStudio.exe` (v1.1.6) and of the [Photoshop plugin](https://www.virustotal.com/gui/file/dad25ee48fb7707b288eca219b0d15a572508844e1e2e9f97b9d55f4423d2c52/detection) (1.1.2).
+> [VirusTotal scan](https://www.virustotal.com/gui/file/6cb348892803c8b086a738b84597eeb28d15c5ed63075665e844a72b5dd3bba7/detection) of `ArtistReferenceStudio.exe` (v1.1.7) and of the [Photoshop plugin](https://www.virustotal.com/gui/file/4581fc717066e68bf1ab1c1cbe600fda5cd6d38beeda37d9e8af2a87c7e779d5/detection) (1.1.3).
 
 ## Privacy
 

@@ -63,4 +63,6 @@ Windows 11, 64-bit. Nothing else to install.
 ## Privacy
 
 Artist Reference Studio works only on your computer and collects no data. The Photoshop link stays on your machine (`localhost` or a local file).
-Settings are stored in the `Data` folder next to the exe.
+Settings, boards and the Photoshop link file are stored only in the `Data` folder next to the exe; nothing is written elsewhere on your PC. The local link accepts only requests from this computer that carry your pairing code, and refuses web pages.
+
+The [source code](https://github.com/Lgnzzz/Artist-Reference-Studio) is public for review.

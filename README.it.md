@@ -60,7 +60,7 @@ Windows 11 a 64 bit. Nient'altro da installare.
 > **Al primo avvio** Windows potrebbe mostrare *"PC protetto da Windows"*, perché l'app non ha una firma digitale.
 > Clicca **Ulteriori informazioni → Esegui comunque**.
 >
-> [Analisi VirusTotal](https://www.virustotal.com/gui/file/3e7a2a2c1c40831d91ead26328c35db8e2f4d13b344ae302ff84454fe26dc8fa/detection) di `ArtistReferenceStudio.exe` (v1.1.5) e del [plugin per Photoshop](https://www.virustotal.com/gui/file/56023707595230ca182f17e53abf6b5e1b48371d94bde3523a3ada3a3e313fbe/detection) (1.1.2).
+> [Analisi VirusTotal](https://www.virustotal.com/gui/file/d929ae99be929075c197c5f74b789f39cd5153ba5f15ea60eade349befbdebf3/detection) di `ArtistReferenceStudio.exe` (v1.1.6) e del [plugin per Photoshop](https://www.virustotal.com/gui/file/dad25ee48fb7707b288eca219b0d15a572508844e1e2e9f97b9d55f4423d2c52/detection) (1.1.2).
 
 ## Privacy
 
